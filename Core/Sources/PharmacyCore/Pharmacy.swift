@@ -53,7 +53,9 @@ public struct PharmacyData: Codable, Sendable {
     public let updatedAt: Date
     public let pharmacies: [Pharmacy]
 
-    public struct Invalid: Error {}
+    public struct Invalid: Error {
+        public init() {}
+    }
 
     public init(json: Data) throws {
         let decoder = JSONDecoder()
