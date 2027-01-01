@@ -23,4 +23,5 @@ unit:
 	TZ=Asia/Tokyo swift test --package-path Core --skip-build
 
 ui:
-	$(BUILD) -derivedDataPath build/ui -only-testing:PharmacyFinderUITests test
+	$(BUILD) -derivedDataPath build/ui -only-testing:PharmacyFinderUITests \
+		-parallel-testing-enabled YES -parallel-testing-worker-count 2 test
