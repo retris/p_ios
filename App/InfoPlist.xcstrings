@@ -1,0 +1,12 @@
+{
+  "sourceLanguage" : "fi",
+  "strings" : {
+    "CFBundleDisplayName" : { "extractionState" : "manual", "localizations" : {
+      "fi" : { "stringUnit" : { "state" : "translated", "value" : "Lähin apteekki" } },
+      "en" : { "stringUnit" : { "state" : "translated", "value" : "Nearest pharmacy" } } } },
+    "NSLocationWhenInUseUsageDescription" : { "extractionState" : "manual", "localizations" : {
+      "fi" : { "stringUnit" : { "state" : "translated", "value" : "Sijaintiasi käytetään lähimpien apteekkien etsimiseen. Etäisyydet lasketaan laitteellasi, eikä sijaintiasi tallenneta." } },
+      "en" : { "stringUnit" : { "state" : "translated", "value" : "Your location is used to find the nearest pharmacies. Distances are worked out on your device and your location is not stored." } } } }
+  },
+  "version" : "1.0"
+}
