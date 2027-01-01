@@ -1,0 +1,7 @@
+{
+  "name": "pharmacy-ios-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Development only. Nothing here ships in the app.",
+  "dependencies": { "opening_hours": "3.17.0" }
+}

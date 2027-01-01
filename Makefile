@@ -18,8 +18,9 @@ test: unit ui
 # The opening hours must not depend on the time zone of the device.
 unit:
 	swift build --package-path Core --build-tests
-	printf '%s\n' Europe/Helsinki America/Los_Angeles Asia/Tokyo | \
-		xargs -P 3 -I{} env TZ={} swift test --package-path Core --skip-build --ignore-lock
+	TZ=Europe/Helsinki swift test --package-path Core --skip-build
+	TZ=America/Los_Angeles swift test --package-path Core --skip-build
+	TZ=Asia/Tokyo swift test --package-path Core --skip-build
 
 ui:
 	$(BUILD) -derivedDataPath build/ui -only-testing:PharmacyFinderUITests test
